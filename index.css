@@ -1,0 +1,462 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 5%;
+  background: white;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar img {
+  width: 70px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-weight: 500;
+  color: navy;
+}
+
+.nav-links li {
+  cursor: pointer;
+}
+
+.hero-bg {
+  background-image: linear-gradient(
+      180deg,
+      rgba(3, 0, 76, 0.781) 100%
+    ),
+    url(https://edu.sqi.ng/wp-content/uploads/2020/02/SQI-CLASS-SHOT.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  padding: 5% 8%;
+  color: white;
+  text-align: left;
+}
+
+.hero-bg h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.hero-bg p {
+  font-size: clamp(1rem, 2vw, 1.3rem);
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.hero-bg a {
+  display: inline-block;
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+  padding: 12px 24px;
+  font-weight: bold;
+  font-size: 1rem;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+.hero-bg a:hover {
+  background: #003f9a;
+}
+
+/* Second Section */
+.second-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 5% 8%;
+  flex-wrap: wrap;
+}
+
+.text-area {
+  flex: 1 1 50%;
+  
+}
+
+.text-area h2 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 900;
+  color: navy;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.text-area p {
+  max-width: 700px;
+  margin-left: 0;
+  margin-bottom: 20px;
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  line-height: 1.7;
+  color: #333;
+}
+
+.text-area p:nth-of-type(1) {
+  border-bottom: 2px solid #07055f6b;
+  padding-bottom: 15px;
+  margin-bottom: 25px;
+}
+
+.text-area a {
+  display: inline-block;
+  background-color: blue;
+  border-radius: 15px;
+  padding: 12px 24px;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.smallbg img {
+  width: 100%;
+  max-width: 600px;
+  object-fit: cover;
+  margin-top: 20px;
+  border-radius: 12px;
+}
+
+/* Cards Section */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 5% 8%;
+}
+
+.card {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  flex: 1 1 350px;
+  max-width: 500px;
+  padding: 20px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Advantages Section */
+.header {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.header h4 {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.header h1 {
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  font-weight: bold;
+}
+
+.advantages {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  width: 85%;
+  margin: auto;
+}
+
+/* Application Section */
+.application-section {
+  background: linear-gradient(to right, #0a0f3c, #1a1550);
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.application-section h1 {
+  font-size: clamp(2rem, 5vw, 2.5rem);
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.application-button {
+  background-color: #0036d1;
+  color: #fff;
+  padding: 15px 30px;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.application-button:hover {
+  background-color: #002bb8;
+}
+
+/* Media Queries for Small Screens */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .second-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .text-area p {
+    text-align: center;
+  }
+
+  .smallbg img {
+    margin-left: 0;
+    margin-top: 20px;
+    max-width: 90%;
+  }
+}
+    .faq-section {
+      max-width: 1200px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .faq-section h1 {
+      font-size: 36px;
+      font-weight: bold;
+      color: #222;
+      margin-bottom: 40px;
+    }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+      gap: 20px;
+    }
+
+    details {
+      background-color: #fff;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      transition: all 0.3s ease;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 16px;
+      color: #222;
+      list-style: none;
+      position: relative;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: '+';
+      position: absolute;
+      right: 0;
+      font-size: 20px;
+      color: #888;
+      transition: transform 0.2s;
+    }
+
+    details[open] summary::after {
+      content: '−';
+      color: #000;
+    }
+
+    details p {
+      margin-top: 15px;
+      font-size: 14px;
+      color: #444;
+      line-height: 1.6;
+    }
+    degree-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  margin: 50px auto;
+  width: 85%;
+}
+
+.degree-content .image img {
+  width: 100%;
+  max-width: 490px;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  .degree-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .word {
+    margin-right: 0;
+    text-align: center;
+  }
+}
+section {
+  padding: 40px 20px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Campus Tour */
+.campus-tour {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.video-box {
+  text-align: center;
+}
+.video-box .thumb {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.tour-title {
+  font-weight: 600;
+  color: #1d1d1d;
+}
+.location {
+  color: gray;
+}
+
+/* Admission */
+.admission {
+  background: linear-gradient(120deg, #030020, #3f3f5a);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+.admission .btn {
+  background: white;
+  color: black;
+  padding: 12px 25px;
+  display: inline-block;
+  text-decoration: none;
+  margin-top: 20px;
+}
+.contact-info {
+  margin-top: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  font-size: 14px;
+}
+
+/* Courses */
+.courses .card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+.card {
+  width: 300px;
+  background: #f7f7f7;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.btn.center {
+  display: block;
+  margin: 30px auto 0;
+  background: #003399;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+/* News */
+.news .news-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.news-card {
+  width: 300px;
+  background: #fff;
+  padding: 15px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+.news-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.news-card h4 {
+  margin: 10px 0 5px;
+}
+
+/* Footer */
+.footer {
+  background: #f0f0f0;
+  padding: 40px 20px 10px;
+}
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;}
